@@ -1,0 +1,101 @@
+{
+  "projectType": "saas",
+  "projectName": "Dayplanr",
+  "projectDescription": "All-in-one productivity app for managing tasks, building habits, tracking goals, and staying focused.",
+  "theme": "palm",
+  "primaryColor": "#7c3aed",
+  "lightColor": "#2563eb",
+  "darkColor": "#f97316",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "installation"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/tasks",
+              "features/goals",
+              "features/habits",
+              "features/focus-sessions"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/dashboard",
+              "customization/themes",
+              "customization/notifications"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/task-management",
+              "guides/goal-tracking",
+              "guides/habit-building",
+              "guides/focus-techniques"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Technical",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "technical/architecture",
+              "technical/tech-stack",
+              "technical/database-schema"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "technical/setup",
+              "technical/environment-variables",
+              "technical/deployment"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "technical/components/overview",
+              "technical/components/ui-library",
+              "technical/components/hooks"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Time-based task organization (Morning, Afternoon, Evening, Night)",
+    "Goal tracking with progress visualization and milestones",
+    "Habit building with streak tracking and heatmap calendars",
+    "Pomodoro timer and focus sessions",
+    "Customizable dashboard with drag-and-drop widgets",
+    "Multi-language support (i18n)",
+    "Theme customization and dark mode",
+    "Calendar scrubber for date navigation",
+    "Task notifications and reminders",
+    "Responsive design for desktop and mobile"
+  ],
+  "publicApiSurface": [
+    "Authentication: signIn(), signUp(), signOut()",
+    "Tasks: Create, read, update, delete tasks with time periods",
+    "Goals: Track progress, set milestones, link tasks to goals",
+    "Habits: Track completion, calculate streaks, generate heatmaps",
+    "Focus Sessions: Start/pause timer, track duration, view history",
+    "Dashboard: Customize layout, toggle modules, save preferences",
+    "Notifications: Schedule task reminders, incomplete task nudges",
+    "Settings: Change language, toggle themes, configure preferences",
+    "Calendar: Select dates, view tasks by date",
+    "Analytics: View focus time, habit completion rates, task statistics"
+  ]
+}
